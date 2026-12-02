@@ -11,16 +11,17 @@ Velora is a Lahore-based everyday jewellery brand offering rings, bracelets, ear
 
 | No. | Member name | Roll number |
 |-----|-------------|-------------|
-| 1 | Nameera Awais | F@^BSCS   |
-| 2 | Khadija Kashif | F26BSCS028 |
+| 1 | Nameera Awais | F26BSCS   |
+| 2 | Khadija Kashif | F26BSCS028|
 | 3 | Roshann-e-Fatima | F26BSCS   |
 | 4 |Manahil Iqbal   |F26BSCS   |
-| 5 |Khadija Nadeem|F26BSCS   |
+| 5 |Khadija Nadeem|F26BSCS055|
 
 ## Links
-- **GitHub repository:** https://github.com/YOUR-USERNAME/5_Velora
-- **Live website (GitHub Pages):** https://YOUR-USERNAME.github.io/5_Velora/
-- **Canva design links:** https://www.canva.com/design/XXXXXXXX
+- **GitHub repository:** https://github.com/khadijakashif289-cloud/Velora_AICT_FinalProject
+- **Live website (GitHub Pages):** https://khadijakashif289-cloud.github.io/GroupNO_Velora/
+- **Canva design links:** https://www.canva.com/design/DAHcNfdVNHg/x9QlhMHM3VJss7OHbhUgRA/edit
+- https://www.canva.com/design/DAHcM9DFLeo/m_dELLbspEShIg_NxDDMBQ/edit
 
 ## Website Pages
 | Page | File | Content |
