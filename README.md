@@ -11,10 +11,10 @@ Velora is a Lahore-based everyday jewellery brand offering rings, bracelets, ear
 
 | No. | Member name | Roll number |
 |-----|-------------|-------------|
-| 1 | Nameera Awais | F26BSCS   |
+| 1 | Nameera Awais | F26BSCS054 |
 | 2 | Khadija Kashif | F26BSCS028 |
-| 3 | Roshann-e-Fatima | F26BSCS   |
-| 4 |Manahil Iqbal   |F26BSCS   |
+| 3 | Roshann-e-Fatima | F26BSCS042 |
+| 4 |Manahil Iqbal   |F26BSCS016 |
 | 5 |Khadija Nadeem|F26BSCS055|
 
 ## Links
